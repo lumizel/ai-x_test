@@ -1,0 +1,15 @@
+# 기초 및 환경 설정
+python-dotenv
+
+# OpenAI API 관련
+openai
+
+# PDF 처리 (Chapter 04)
+pymupdf
+
+# 데이터 처리 및 시각화 (향후 대비)
+pandas
+matplotlib
+
+# 주피터 노트북 관련
+ipykernel
